@@ -29,6 +29,11 @@ jobs:
         run: npm install --no-audit --no-fund
       - name: Build
         run: npm run build
+      - name: Verify production artifact
+        run: |
+          test -f dist/index.html
+          ! grep -q '/src/main.jsx' dist/index.html
+          grep -q '/${{ github.event.repository.name }}/assets/' dist/index.html
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v6
       - name: Upload Pages artifact
