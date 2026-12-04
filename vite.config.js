@@ -17,7 +17,7 @@ export default defineConfig({
         // Make the manifest available to Lighthouse while using `npm run dev`.
         enabled: true,
       },
-      includeAssets: ['favicon.svg', 'icons.svg', 'pwa-icon.svg'],
+      includeAssets: ['favicon.svg', 'icons.svg', 'pwa-icon.svg', 'pwa-icon-512.png'],
       workbox: {
         // Cache all generated assets, including React and Vite SVG logos.
         // This makes them available after the application has been visited once.
@@ -37,9 +37,9 @@ export default defineConfig({
         theme_color: '#ffffff',
         icons: [
           {
-            src: `${base}pwa-icon.svg`,
+            src: `${base}pwa-icon-512.png`,
             sizes: '512x512',
-            type: 'image/svg+xml',
+            type: 'image/png',
             purpose: 'any maskable'
           }
         ],
