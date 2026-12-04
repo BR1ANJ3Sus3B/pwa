@@ -41,13 +41,13 @@ export default defineConfig({
         ],
         screenshots: [
           {
-            src: `${base}screenshots/desktop-wide.jpeg`,
+            src: `${base}Assets/desktop-wide.jpeg`,
             sizes: '1280x720',
             type: 'image/jpeg',
             form_factor: 'wide'
           },
           {
-            src: `${base}screenshots/perrito.jpeg`,
+            src: `${base}Assets/perrito.jpeg`,
             sizes: '736x736',
             type: 'image/jpeg'
           }
