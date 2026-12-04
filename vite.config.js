@@ -13,7 +13,7 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['favicon.svg', 'icons.svg'],
+      includeAssets: ['favicon.svg', 'icons.svg', 'pwa-icon.svg'],
       workbox: {
         // Cache all generated assets, including React and Vite SVG logos.
         // This makes them available after the application has been visited once.
@@ -31,11 +31,20 @@ export default defineConfig({
         display: 'standalone',
         background_color: '#f50808',
         theme_color: '#ffffff',
-       icons: [
+        icons: [
+          {
+            src: `${base}pwa-icon.svg`,
+            sizes: '512x512',
+            type: 'image/svg+xml',
+            purpose: 'any maskable'
+          }
+        ],
+        screenshots: [
           {
             src: `${base}screenshots/angry%20cat.jpeg`,
             sizes: '720x720',
-            type: 'image/jpeg'
+            type: 'image/jpeg',
+            form_factor: 'wide'
           },
           {
             src: `${base}screenshots/perrito.jpeg`,
