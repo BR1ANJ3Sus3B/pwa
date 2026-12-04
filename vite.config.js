@@ -13,6 +13,10 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
+      devOptions: {
+        // Make the manifest available to Lighthouse while using `npm run dev`.
+        enabled: true,
+      },
       includeAssets: ['favicon.svg', 'icons.svg', 'pwa-icon.svg'],
       workbox: {
         // Cache all generated assets, including React and Vite SVG logos.
