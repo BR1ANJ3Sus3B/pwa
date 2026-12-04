@@ -41,8 +41,8 @@ export default defineConfig({
         ],
         screenshots: [
           {
-            src: `${base}screenshots/angry%20cat.jpeg`,
-            sizes: '720x720',
+            src: `${base}screenshots/desktop-wide.jpeg`,
+            sizes: '1280x720',
             type: 'image/jpeg',
             form_factor: 'wide'
           },
